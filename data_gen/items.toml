@@ -566,7 +566,7 @@ data_id = 79
 label = "Sun Stone"
 id = 80
 clas = "bagitem"
-group = "items"
+group = ["items", "evo_items"]
 data_id = 80
 classification = "progression_deprioritized_skip_balancing"
 
@@ -574,7 +574,7 @@ classification = "progression_deprioritized_skip_balancing"
 label = "Moon Stone"
 id = 81
 clas = "bagitem"
-group = "items"
+group = ["items", "evo_items"]
 data_id = 81
 classification = "progression_deprioritized_skip_balancing"
 
@@ -582,7 +582,7 @@ classification = "progression_deprioritized_skip_balancing"
 label = "Fire Stone"
 id = 82
 clas = "bagitem"
-group = "items"
+group = ["items", "evo_items"]
 data_id = 82
 classification = "progression_deprioritized_skip_balancing"
 
@@ -590,7 +590,7 @@ classification = "progression_deprioritized_skip_balancing"
 label = "Thunderstone"
 id = 83
 clas = "bagitem"
-group = "items"
+group = ["items", "evo_items"]
 data_id = 83
 classification = "progression_deprioritized_skip_balancing"
 
@@ -598,7 +598,7 @@ classification = "progression_deprioritized_skip_balancing"
 label = "Water Stone"
 id = 84
 clas = "bagitem"
-group = "items"
+group = ["items", "evo_items"]
 data_id = 84
 classification = "progression_deprioritized_skip_balancing"
 
@@ -606,7 +606,7 @@ classification = "progression_deprioritized_skip_balancing"
 label = "Leaf Stone"
 id = 85
 clas = "bagitem"
-group = "items"
+group = ["items", "evo_items"]
 data_id = 85
 classification = "progression_deprioritized_skip_balancing"
 
@@ -761,7 +761,7 @@ data_id = 106
 label = "Shiny Stone"
 id = 107
 clas = "bagitem"
-group = "items"
+group = ["items", "evo_items"]
 data_id = 107
 classification = "progression_deprioritized_skip_balancing"
 
@@ -769,7 +769,7 @@ classification = "progression_deprioritized_skip_balancing"
 label = "Dusk Stone"
 id = 108
 clas = "bagitem"
-group = "items"
+group = ["items", "evo_items"]
 data_id = 108
 classification = "progression_deprioritized_skip_balancing"
 
@@ -777,7 +777,7 @@ classification = "progression_deprioritized_skip_balancing"
 label = "Dawn Stone"
 id = 109
 clas = "bagitem"
-group = "items"
+group = ["items", "evo_items"]
 data_id = 109
 classification = "progression_deprioritized_skip_balancing"
 
@@ -785,7 +785,7 @@ classification = "progression_deprioritized_skip_balancing"
 label = "Oval Stone"
 id = 110
 clas = "specialbagitem"
-group = "items"
+group = ["items", "evo_items"]
 data_id = 110
 classification = "progression_deprioritized_skip_balancing"
 
@@ -793,7 +793,7 @@ classification = "progression_deprioritized_skip_balancing"
 label = "Odd Keystone"
 id = 111
 clas = "specialbagitem"
-group = "items"
+group = ["items", "enc_items"]
 data_id = 111
 classification = "progression_deprioritized_skip_balancing"
 
@@ -1416,7 +1416,7 @@ data_id = 198
 label = "King's Rock"
 id = 221
 clas = "specialbagitem"
-group = "items"
+group = ["items", "evo_items"]
 data_id = 199
 classification = "progression_deprioritized_skip_balancing"
 
@@ -1456,7 +1456,7 @@ data_id = 203
 label = "DeepSeaTooth"
 id = 226
 clas = "specialbagitem"
-group = "items"
+group = ["items", "evo_items"]
 data_id = 204
 classification = "progression_deprioritized_skip_balancing"
 
@@ -1464,7 +1464,7 @@ classification = "progression_deprioritized_skip_balancing"
 label = "DeepSeaScale"
 id = 227
 clas = "specialbagitem"
-group = "items"
+group = ["items", "evo_items"]
 data_id = 205
 classification = "progression_deprioritized_skip_balancing"
 
@@ -1509,7 +1509,7 @@ data_id = 210
 label = "Metal Coat"
 id = 233
 clas = "specialbagitem"
-group = "items"
+group = ["items", "evo_items"]
 data_id = 211
 classification = "progression_deprioritized_skip_balancing"
 
@@ -1525,7 +1525,7 @@ data_id = 212
 label = "Dragon Scale"
 id = 235
 clas = "specialbagitem"
-group = "items"
+group = ["items", "evo_items"]
 data_id = 213
 classification = "progression_deprioritized_skip_balancing"
 
@@ -1660,7 +1660,7 @@ data_id = 229
 label = "Up-Grade"
 id = 252
 clas = "specialbagitem"
-group = "items"
+group = ["items", "evo_items"]
 data_id = 230
 classification = "progression_deprioritized_skip_balancing"
 
@@ -2161,7 +2161,7 @@ data_id = 298
 label = "Protector"
 id = 321
 clas = "specialbagitem"
-group = "items"
+group = ["items", "evo_items"]
 data_id = 299
 classification = "progression_deprioritized_skip_balancing"
 
@@ -2169,7 +2169,7 @@ classification = "progression_deprioritized_skip_balancing"
 label = "Electirizer"
 id = 322
 clas = "specialbagitem"
-group = "items"
+group = ["items", "evo_items"]
 data_id = 300
 classification = "progression_deprioritized_skip_balancing"
 
@@ -2177,7 +2177,7 @@ classification = "progression_deprioritized_skip_balancing"
 label = "Magmarizer"
 id = 323
 clas = "specialbagitem"
-group = "items"
+group = ["items", "evo_items"]
 data_id = 301
 classification = "progression_deprioritized_skip_balancing"
 
@@ -2185,7 +2185,7 @@ classification = "progression_deprioritized_skip_balancing"
 label = "Dubious Disc"
 id = 324
 clas = "specialbagitem"
-group = "items"
+group = ["items", "evo_items"]
 data_id = 302
 classification = "progression_deprioritized_skip_balancing"
 
@@ -2193,7 +2193,7 @@ classification = "progression_deprioritized_skip_balancing"
 label = "Reaper Cloth"
 id = 325
 clas = "specialbagitem"
-group = "items"
+group = ["items", "evo_items"]
 data_id = 303
 classification = "progression_deprioritized_skip_balancing"
 
@@ -2201,7 +2201,7 @@ classification = "progression_deprioritized_skip_balancing"
 label = "Razor Claw"
 id = 326
 clas = "specialbagitem"
-group = "items"
+group = ["items", "evo_items"]
 data_id = 304
 classification = "progression_deprioritized_skip_balancing"
 
@@ -2209,7 +2209,7 @@ classification = "progression_deprioritized_skip_balancing"
 label = "Razor Fang"
 id = 327
 clas = "specialbagitem"
-group = "items"
+group = ["items", "evo_items"]
 data_id = 305
 classification = "progression_deprioritized_skip_balancing"
 
@@ -3038,7 +3038,7 @@ data_id = 408
 label = "Poke Radar"
 id = 431
 clas = "bagitem"
-group = "key_items"
+group = ["key_items", "enc_items"]
 data_id = 409
 classification = "progression"
 
@@ -3141,7 +3141,7 @@ data_id = 422
 label = "Old Rod"
 id = 445
 clas = "bagitem"
-group = "key_items"
+group = ["key_items", "enc_items"]
 classification = "progression"
 data_id = 423
 
@@ -3149,7 +3149,7 @@ data_id = 423
 label = "Good Rod"
 id = 446
 clas = "bagitem"
-group = "key_items"
+group = ["key_items", "enc_items"]
 classification = "progression"
 data_id = 424
 
@@ -3157,7 +3157,7 @@ data_id = 424
 label = "Super Rod"
 id = 447
 clas = "bagitem"
-group = "key_items"
+group = ["key_items", "enc_items"]
 classification = "progression"
 data_id = 425
 
@@ -3172,7 +3172,7 @@ data_id = 426
 label = "Poffin Case"
 id = 449
 clas = "specialbagitem"
-group = "key_items"
+group = ["key_items", "enc_items"]
 data_id = 427
 classification = "progression"
 
@@ -3395,7 +3395,7 @@ group = "poketch_apps"
 label = "MARKING MAP"
 id = 12
 clas = "poketchapp"
-group = "poketch_apps"
+group = ["poketch_apps", "enc_items"]
 classification = "progression"
 
 [linksearcher]
@@ -4204,42 +4204,42 @@ group = "accessory"
 label = "Sapphire Cartridge"
 id = 5
 clas = "special"
-group = "gbacart"
+group = ["gbacart", "enc_items"]
 classification = "progression"
 
 [ruby_cartridge]
 label = "Ruby Cartridge"
 id = 6
 clas = "special"
-group = "gbacart"
+group = ["gbacart", "enc_items"]
 classification = "progression"
 
 [emerald_cartridge]
 label = "Emerald Cartridge"
 id = 7
 clas = "special"
-group = "gbacart"
+group = ["gbacart", "enc_items"]
 classification = "progression"
 
 [firered_cartridge]
 label = "Fire Red Cartridge"
 id = 8
 clas = "special"
-group = "gbacart"
+group = ["gbacart", "enc_items"]
 classification = "progression"
 
 [leafgreen_cartridge]
 label = "Leaf Green Cartridge"
 id = 9
 clas = "special"
-group = "gbacart"
+group = ["gbacart", "enc_items"]
 classification = "progression"
 
 [linking_cord]
 label = "Linking Cord"
 id = 471
 clas = "bagitem"
-group = "key_items"
+group = ["key_items", "evo_items"]
 classification = "progression_deprioritized_skip_balancing"
 data_id = 449
 
@@ -4247,7 +4247,7 @@ data_id = 449
 label = "TM93 Rollout"
 id = 472
 clas = "specialbagitem"
-group = ["tmhms", "tm93", "rollout"]
+group = ["tmhms", "evo_items", "tm93", "rollout"]
 classification = "progression_deprioritized_skip_balancing"
 data_id = 450
 
@@ -4255,7 +4255,7 @@ data_id = 450
 label = "TM94 Ancient Power"
 id = 473
 clas = "specialbagitem"
-group = ["tmhms", "tm94", "ancient_power"]
+group = ["tmhms", "evo_items", "tm94", "ancient_power"]
 classification = "progression_deprioritized_skip_balancing"
 data_id = 451
 
@@ -4263,7 +4263,7 @@ data_id = 451
 label = "TM95 Double Hit"
 id = 474
 clas = "specialbagitem"
-group = ["tmhms", "tm95", "double_hit"]
+group = ["tmhms", "evo_items", "tm95", "double_hit"]
 classification = "progression_deprioritized_skip_balancing"
 data_id = 452
 
@@ -4271,7 +4271,7 @@ data_id = 452
 label = "TM96 Mimic"
 id = 475
 clas = "specialbagitem"
-group = ["tmhms", "tm96", "mimic"]
+group = ["tmhms", "evo_items", "tm96", "mimic"]
 classification = "progression_deprioritized_skip_balancing"
 data_id = 453
 
@@ -4294,14 +4294,14 @@ label = "Tree Camera"
 id = 12
 clas = "special"
 classification = "progression"
-group = "dowsing_machine_upgrade"
+group = ["dowsing_machine_upgrade", "enc_items"]
 
 [feebas_upgrade]
 label = "PokeSonar"
 id = 13
 clas = "special"
 classification = "progression"
-group = "dowsing_machine_upgrade"
+group = ["dowsing_machine_upgrade", "enc_items"]
 
 [hm_reader]
 label = "HM Reader"
