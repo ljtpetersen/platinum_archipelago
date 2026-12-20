@@ -50,13 +50,10 @@ trainers = [
 [route_225_gate_to_fight_area]
 exits = [
     "route_225",
-    "fight_area",
+    "fight_area_northwest",
 ]
 header = "route_225_gate_to_fight_area"
 group = "fight_area"
-locs = [
-    "fight_area_super_rod",
-]
 
 [great_marsh_4]
 exits = [
@@ -1000,22 +997,43 @@ header = "twinleaf_town_southwest_house"
 [fight_area]
 exits = [
     "snowpoint_city",
-    "route_225_gate_to_fight_area",
+    "fight_area_northwest",
     "fight_area_middle_house",
     "fight_area_mart",
     "fight_area_pokecenter_1f",
     "battle_frontier_gate_to_fight_area",
     "fight_area_south_house",
     "route_230",
-]
-locs = [
-    "fly_fight_area",
+    "virt_fly_fight_area",
 ]
 header = "fight_area"
 group = "fight_area"
 trainers = [
     "leader_volkner_fight_area",
     "elite_four_flint_fight_area",
+]
+
+[fight_area_northwest]
+exits = [
+    "route_225_gate_to_fight_area",
+    "fight_area",
+    "virt_fly_fight_area",
+]
+header = "fight_area"
+group = "fight_area"
+locs = [
+    "fight_area_super_rod",
+]
+events = [
+    "fight_area_northwest",
+]
+
+[virt_fly_fight_area]
+exits = []
+header = "fight_area"
+group = "fight_area"
+locs = [
+    "fly_fight_area",
 ]
 
 [fight_area_middle_house]
